@@ -1,0 +1,123 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Form Element</title>
+
+    <style>
+        label, textarea, select {
+            display:block;
+            margin: 8px;
+            padding: 4px;
+         }
+    </style>
+ </head>
+ <body>
+    <h1>Advanced Form Element</h1>
+    <!-- text area -->
+     <h2>Contact Form Practical</h2>
+
+     <div>
+        <form>
+            <label for="Name:">Name:</label>
+            <input type="text" name="Name" id="Name" placeholder="Enter Your name">
+
+
+            <label for="email:">Email:</label>
+            <input type="email" name="email" id="email" placeholder="Enter Your email">
+
+            <label for="message">Message:</label>
+             <textarea name="message" id="message" rows="5" cols="24" placeholder="Enter your message"></textarea>
+
+             <input type="submit" name="submit" id="submit">
+
+        </form>
+     </div>
+
+<!-- Select Element -->
+        
+        <div>
+            <h2>Dropdown Select using Form</h2>
+            
+            <form>           
+                <label for="country">Country:</label>
+                <select name="country" id="country"> 
+                <option value="usa">USA</option>
+                <option value="canada">Canada</option>
+                <option value="uk">United Kingdom</option>
+                <option value="bd">Bangladesh</option>
+                </select>
+            </form>
+        </div>
+ 
+
+        <!-- Radio Button and checkboxes -->
+         
+        <div>
+            <h1> Radio Button and checkboxes</h1>
+
+            <form>
+                <label for="">Gender:</label>
+                <label>
+                    <input type="radio" name="gender" id="male" value="male"> male
+                </label>
+
+                <label>
+                    <input type="radio" name="gender" id="female" value="female"> female
+                </label>
+
+            </form>
+        </div>
+
+        <!-- Select Dress Color -->
+
+        <div>
+            <h2> Select Dress Color</h2>
+            
+            <form>
+                <label for="color">Color:</label>
+                 <label>
+                    <input type="radio" name="color" id="rad" value="rad"> Rad
+                 </label>
+
+                 <label>
+                    <input type="radio" name="color" id="yellow" value="yellow"> yellow
+                 </label>
+ 
+                 <label>
+                    <input type="radio" name="color" id="white" value="white"> white
+                 </label>
+
+                  <label>
+                    <input type="radio" name="color" id="sky" value="sky"> sky
+                 </label>
+                  
+            </form>     
+        </div>
+
+        <!-- Select your Skills-->
+
+        <div>
+            <h2>Select your Skills</h2>
+
+            <form>
+                <label>
+                    <input type="checkbox" name="skills" value="html"> html
+                </label>
+
+                <label>
+                    <input type="checkbox" name="skills" value="css"> CSS
+                </label>
+
+                <label>
+                    <input type="checkbox" name="skills" value="Js"> Javascript
+                </label>
+
+                <label>
+                    <input type="checkbox" name="skills" value="next js"> Next js
+                </label> 
+            </form>
+        </div>
+ </body>
+ </html>
